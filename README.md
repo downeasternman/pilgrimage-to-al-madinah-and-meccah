@@ -4,14 +4,15 @@
 
 ![Volume II cover, the Kaaba at Mecca](cover-volume-2.jpg)
 
-Richard Francis Burton’s account of his 1853 journey to Medina and Mecca, travelling in disguise as a Muslim pilgrim. The two volumes of the 1855 narrative are combined here into one book, and Burton’s notes are linked to the passages they explain.
+Richard Francis Burton’s Personal Narrative of a Pilgrimage to Al-Madinah and Meccah is his 1853 journey to Medina and Mecca, travelling in disguise. The two volumes are combined here in one book, and his notes are linked.
 
-The printed book puts the notes at the foot of the page or in a separate apparatus, where a digital copy usually leaves them as dead markers. In these files a note number opens the note, and the note returns to the sentence.
+## Download
 
-## Files
+- [EPUB](https://github.com/downeasternman/pilgrimage-to-al-madinah-and-meccah/releases/download/v1.0.0/Personal-Narrative-of-a-Pilgrimage-to-Al-Madinah-and-Meccah.epub) for phones, computers, and most reading apps.
+- [Kobo edition](https://github.com/downeasternman/pilgrimage-to-al-madinah-and-meccah/releases/download/v1.0.0/Personal-Narrative-of-a-Pilgrimage-to-Al-Madinah-and-Meccah.kepub.epub). Copy this `.kepub.epub` file onto a Kobo.
 
-- `Personal-Narrative-of-a-Pilgrimage-to-Al-Madinah-and-Meccah.epub` — standard EPUB, for phones, computers, and most reading apps.
-- `Personal-Narrative-of-a-Pilgrimage-to-Al-Madinah-and-Meccah.kepub.epub` — Kobo edition. Copy this file onto a Kobo. The `.kepub.epub` name is the form the Kobo reads as a KEPUB.
+The same files are in this repository. Click a note number to open the note, then use the return mark to go back to the sentence.
+
 - `cover-volume-1.jpg` — Volume I, Burton looking toward Medina and the Prophet’s Mosque.
 - `cover-volume-2.jpg` — Volume II, Burton looking toward the Kaaba at Mecca.
 
@@ -20,6 +21,16 @@ The printed book puts the notes at the foot of the page or in a separate apparat
 The narrative follows the journey from Egypt through the pilgrimage, with Burton’s observations on the rites, the cities, and the people he travelled among. The chapters run through Chapter XXXIV, followed by the appendices.
 
 A short transcriber note at the end describes how one appendix was laid out in the printed manuscript. Three note markers in the source have no matching note, so those markers are left as plain text.
+
+## All Burton editions
+
+- [Burton editions catalog](https://downeasternman.github.io/burton-editions/)
+
+## Support this edition
+
+If this book is useful, you can support the work at [GitHub Sponsors](https://github.com/sponsors/downeasternman). Support helps finish Volumes 8–10 of the Nights and prepare the Pilgrimage as two volumes.
+
+If you want another public-domain book prepared the same way, with linked notes and EPUB and Kobo files, open an issue on this repository and name the book.
 
 ## Rights
 
